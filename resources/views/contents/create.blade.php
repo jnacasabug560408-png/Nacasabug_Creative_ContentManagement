@@ -30,13 +30,11 @@
                             <div class="col-md-6 mb-4">
                                 <label for="category_id" class="form-label fw-bold">Category</label>
                                 <select class="form-select" id="category_id" name="category_id" required>
-    <option value="" selected disabled>Select Category</option>
-    
-    {{-- Ito ang mag-lo-loop sa lahat ng in-insert mo sa SQL --}}
-    @foreach($categories as $category)
-        <option value="{{ $category->id }}">{{ $category->name }}</option>
-    @endforeach
-</select>
+                                    <option value="" selected disabled>Select Category</option>
+                                        @foreach($categories as $category)
+                                    <option value="{{ $category->id }}">{{ $category->name }}</option>
+                                        @endforeach
+                                </select>
 
                             {{-- STATUS --}}
                             <div class="col-md-6 mb-4">
